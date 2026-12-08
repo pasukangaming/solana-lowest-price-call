@@ -1,0 +1,1 @@
+{"description":"A program that writes one bold SOL lowest-price call for the next 24 hours (9 Dec 2026): a specific floor, the support it breaks, and the trend behind it.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"solana-lowest-price-call","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
